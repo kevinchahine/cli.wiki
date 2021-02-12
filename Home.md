@@ -3,7 +3,8 @@ Welcome to the cli wiki!
 Here is some things cli can do very easily.
 
 Show each character in a different color with just a few lines of code.
-`#include <cli/iocolor.h>
+`
+#include <cli/iocolor.h>
 #include <cli/color.h>
 
 #include <iostream>
